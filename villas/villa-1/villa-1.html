@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Вилла 1 · Анайя, Китай</title>
+<style>
+@font-face{font-family:"Cormorant";font-weight:500;font-style:normal;src:url(../fonts/cormorant-garamond-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:normal;src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant";font-weight:600;font-style:normal;src:url(../fonts/cormorant-garamond-cyrillic-600-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant";font-weight:600;font-style:normal;src:url(../fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url(../fonts/cormorant-garamond-cyrillic-500-italic.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1f2a2e;--muted:#5d6a6e;--sea:#1f8a8f;--sand:#f6f1e8;--gold:#b08a4f;--line:#e4dccd}
+html,body{width:210mm;height:297mm}
+body{font-family:"Inter",sans-serif;color:var(--ink);font-size:8.6pt;line-height:1.45;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;overflow:hidden;display:flex;flex-direction:column}
+
+.hero{position:relative;height:82mm;flex:none}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,35,.45) 0%,rgba(10,30,35,0) 30%,rgba(10,30,35,0) 38%,rgba(10,30,35,.88) 100%)}
+.hero .top{position:absolute;top:8mm;left:12mm;right:12mm;z-index:2;display:flex;justify-content:space-between;color:#fff;font-size:7.4pt;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.hero .title{position:absolute;left:12mm;right:12mm;bottom:8mm;z-index:2;color:#fff}
+.hero h1{text-shadow:0 1px 8px rgba(0,0,0,.35);font-family:"Cormorant",serif;font-weight:600;font-size:38pt;line-height:1;letter-spacing:.01em}
+.hero h1 em{font-style:italic;font-weight:500;color:#fff}
+.hero .sub{margin-top:2.5mm;font-size:9.4pt;font-weight:300;opacity:.95;max-width:150mm}
+
+.region{background:var(--sand);padding:4mm 12mm;display:flex;gap:6mm;align-items:center;border-bottom:1px solid var(--line);flex:none}
+.region .star{font-family:"Cormorant",serif;font-size:22pt;color:var(--gold);line-height:1}
+.region p{font-size:8.5pt;color:var(--ink)}
+.region b{font-weight:600}
+
+.facts{display:grid;grid-template-columns:repeat(6,1fr);padding:4mm 12mm 3.5mm;gap:2mm;flex:none}
+.fact{border-left:1.5px solid var(--gold);padding-left:2.5mm}
+.fact .v{font-family:"Cormorant",serif;font-weight:600;font-size:16pt;line-height:1.05;color:var(--sea)}
+.fact .l{font-size:6.8pt;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:.6mm;line-height:1.25}
+
+.body{display:grid;grid-template-columns:1.08fr 1fr;gap:7mm;padding:1mm 12mm 0;flex:none}
+h2{font-family:"Cormorant",serif;font-weight:600;font-size:13.5pt;color:var(--ink);margin-bottom:1.4mm;line-height:1.1}
+h2 small{font-family:"Inter";font-size:6.6pt;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.6mm;font-weight:600}
+p+p{margin-top:1.6mm}
+.lead{font-weight:500}
+ul{list-style:none}
+li{position:relative;padding-left:3.6mm;margin-bottom:1.05mm}
+li::before{content:"";position:absolute;left:0;top:1.6mm;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--sea)}
+li b{font-weight:600}
+.block+.block{margin-top:2.2mm}
+
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:26mm 26mm;gap:1.6mm;padding:3.5mm 12mm 0;flex:none}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;border-radius:1.2mm}
+.gallery .wide{grid-column:span 2}
+
+.foot{margin-top:auto;padding:3mm 12mm 5mm;flex:none}
+.note{background:#fbf4e6;border-left:2.5px solid var(--gold);padding:2.4mm 3.5mm;font-size:8pt;line-height:1.4}
+.note b{color:#8a6a35}
+.bottom{display:flex;justify-content:space-between;align-items:center;margin-top:3mm;font-size:7.4pt;color:var(--muted)}
+.bottom .cta{font-family:"Cormorant",serif;font-style:italic;font-size:13pt;color:var(--sea)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hero">
+    <img src="img/11.jpg" alt="">
+    <div class="top"><span>Китай · Побережье Бохайского залива</span><span>Курорт Анайя</span></div>
+    <div class="title">
+      <h1>Вилла с бассейном <em>в Анайя</em></h1>
+      <div class="sub">Трёхэтажный гостевой дом 2019 года в четвёртой очереди парка Анайя: собственный бассейн, игровая зона и 4 спальни для большой семьи или компании друзей.</div>
+    </div>
+  </div>
+
+  <div class="region">
+    <div class="star">✦</div>
+    <p><b>Анайя — один из самых красивых и престижных курортов Китая.</b> Песчаные пляжи, знаменитая часовня у моря, галереи и уютные кафе. Здесь любят отдыхать многие знаменитости: актёры, музыканты и деятели культуры.</p>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><div class="v">2019</div><div class="l">год<br>постройки</div></div>
+    <div class="fact"><div class="v">3</div><div class="l">этажа</div></div>
+    <div class="fact"><div class="v">4</div><div class="l">спальни</div></div>
+    <div class="fact"><div class="v">до 8*</div><div class="l">взрослых<br>гостей</div></div>
+    <div class="fact"><div class="v">5×3,2 м</div><div class="l">собственный<br>бассейн</div></div>
+    <div class="fact"><div class="v">5 мин</div><div class="l">до моря<br>на машине</div></div>
+  </div>
+
+  <div class="body">
+    <div>
+      <div class="block">
+        <h2><small>О вилле</small>Всё для отдыха, не выходя из дома</h2>
+        <p class="lead">Среди гостевых домов Анайя это единственный, где есть одновременно большой бассейн, две игровые приставки и электрический стол для маджонга.</p>
+        <p>Большой бассейн на переднем дворе (5 × 3,2 м): вода меняется после каждого гостя, в комплекте 3 надувных круга, так что наплескаться вдоволь смогут и взрослые, и дети. Приставка Nintendo и аркадный автомат «Лунная шкатулка» дают доступ к более чем 20 000 игр, включая игры с сенсорным управлением.</p>
+        <p>На заднем дворе: утопленная зона отдыха, качели с лунным светильником, детский транспорт и пляжные игрушки, а также терраса с уличной мебелью.</p>
+      </div>
+      <div class="block">
+        <h2><small>Расположение</small>Море в 10 минутах пешком</h2>
+        <p>До моря у часовни Анайя 5 минут на машине или 10 минут пешком, до третьей столовой 5 минут пешком.</p>
+      </div>
+    </div>
+    <div>
+      <div class="block">
+        <h2><small>Спальни</small>Большие кровати и латексные матрасы</h2>
+        <ul>
+          <li><b>Главная спальня (2-й этаж):</b> кожаная кровать king-size 2 × 2,2 м</li>
+          <li><b>Детская «пиратская» (2-й этаж):</b> двухъярусная кровать, внизу 1,8 × 2 м, наверху 1,5 × 2 м</li>
+          <li><b>Спальня-татами:</b> 2,8 × 3 м</li>
+          <li><b>Спальня на 1-м этаже:</b> кожаная кровать 1,5 × 2 м</li>
+        </ul>
+        <p style="margin-top:1.4mm;color:var(--muted)">Мебель из массива дерева и натуральной кожи. Импортные латексные матрасы средней жёсткости удобны и детям, и пожилым гостям.</p>
+      </div>
+      <div class="block">
+        <h2><small>Удобства</small>На вилле есть</h2>
+        <ul>
+          <li>Бассейн с шезлонгами и надувными кругами</li>
+          <li>Nintendo Switch и аркадный автомат (20 000+ игр)</li>
+          <li>Электрический стол для маджонга</li>
+          <li>Терраса, качели, зона отдыха во дворе</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery">
+    <img class="wide" src="img/6.jpg" alt="">
+    <img src="img/1.jpg" alt="">
+    <img src="img/12.jpg" alt="">
+    <img src="img/14.jpg" alt="">
+    <img src="img/5.jpg" alt="">
+    <img src="img/4.jpg" alt="">
+    <img src="img/18.jpg" alt="">
+  </div>
+
+  <div class="foot">
+    <div class="note"><b>* Размещение.</b> Максимальная вместимость виллы — 8 взрослых гостей. Для размещения всех гостей вашей группы запрошен вариант с двумя дополнительными спальнями рядом с виллой.</div>
+    <div class="bottom"><span>Вилла 1 · Анайя, Китай</span><span class="cta">Ждём ваших бронирований!</span></div>
+  </div>
+
+</div>
+</body>
+</html>
