@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Вилла 3 · Бэйдайхэ, остров Сяньло</title>
+<style>
+@font-face{font-family:"Cormorant";font-weight:500;font-style:normal;src:url(../fonts/cormorant-garamond-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:normal;src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant";font-weight:600;font-style:normal;src:url(../fonts/cormorant-garamond-cyrillic-600-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant";font-weight:600;font-style:normal;src:url(../fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url(../fonts/cormorant-garamond-cyrillic-500-italic.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1f2a2e;--muted:#5d6a6e;--sea:#1f8a8f;--sand:#f6f1e8;--gold:#b08a4f;--line:#e4dccd}
+html,body{width:210mm;height:297mm}
+body{font-family:"Inter",sans-serif;color:var(--ink);font-size:8.6pt;line-height:1.45;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;overflow:hidden;display:flex;flex-direction:column}
+
+.hero{position:relative;height:73mm;flex:none}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 88%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,35,.45) 0%,rgba(10,30,35,0) 30%,rgba(10,30,35,0) 38%,rgba(10,30,35,.88) 100%)}
+.hero .top{position:absolute;top:8mm;left:12mm;right:12mm;z-index:2;display:flex;justify-content:space-between;color:#fff;font-size:7.4pt;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.hero .title{position:absolute;left:12mm;right:12mm;bottom:8mm;z-index:2;color:#fff}
+.hero h1{text-shadow:0 1px 8px rgba(0,0,0,.35);font-family:"Cormorant",serif;font-weight:600;font-size:38pt;line-height:1;letter-spacing:.01em}
+.hero h1 em{font-style:italic;font-weight:500;color:#fff}
+.hero .sub{margin-top:2.5mm;font-size:9.4pt;font-weight:300;opacity:.95;max-width:150mm}
+
+.region{background:var(--sand);padding:4mm 12mm;display:flex;gap:6mm;align-items:center;border-bottom:1px solid var(--line);flex:none}
+.region .star{font-family:"Cormorant",serif;font-size:22pt;color:var(--gold);line-height:1}
+.region p{font-size:8.5pt;color:var(--ink)}
+.region b{font-weight:600}
+
+.facts{display:grid;grid-template-columns:repeat(6,1fr);padding:4mm 12mm 3.5mm;gap:2mm;flex:none}
+.fact{border-left:1.5px solid var(--gold);padding-left:2.5mm}
+.fact .v{font-family:"Cormorant",serif;font-weight:600;font-size:16pt;line-height:1.05;color:var(--sea)}
+.fact .l{font-size:6.8pt;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:.6mm;line-height:1.25}
+
+.body{display:grid;grid-template-columns:1.08fr 1fr;gap:7mm;padding:1mm 12mm 0;flex:none}
+h2{font-family:"Cormorant",serif;font-weight:600;font-size:13.5pt;color:var(--ink);margin-bottom:1.4mm;line-height:1.1}
+h2 small{font-family:"Inter";font-size:6.6pt;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.6mm;font-weight:600}
+p+p{margin-top:1.6mm}
+.lead{font-weight:500}
+ul{list-style:none}
+li{position:relative;padding-left:3.6mm;margin-bottom:1.05mm}
+li::before{content:"";position:absolute;left:0;top:1.6mm;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--sea)}
+li b{font-weight:600}
+.block+.block{margin-top:2.2mm}
+
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:24.5mm 24.5mm;gap:1.6mm;padding:3.5mm 12mm 0;flex:none}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;border-radius:1.2mm}
+.gallery .wide{grid-column:span 2}
+
+.foot{margin-top:auto;padding:3mm 12mm 5mm;flex:none}
+.note{background:#fbf4e6;border-left:2.5px solid var(--gold);padding:2.4mm 3.5mm;font-size:8pt;line-height:1.4}
+.note b{color:#8a6a35}
+.bottom{display:flex;justify-content:space-between;align-items:center;margin-top:3mm;font-size:7.4pt;color:var(--muted)}
+.bottom .cta{font-family:"Cormorant",serif;font-style:italic;font-size:13pt;color:var(--sea)}
+.rooms li{margin-bottom:.8mm}.rooms .fl{font-size:6.6pt;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:1.2mm 0 .8mm}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hero">
+    <img src="img/51.jpg" alt="">
+    <div class="top"><span>Циньхуандао · Бэйдайхэ · Наньдайхэ</span><span>Остров Сяньлодао</span></div>
+    <div class="title">
+      <h1>Дом «Гнёзда» <em>у моря</em></h1>
+      <div class="sub">Двухэтажный гостевой дом 2023 года с отдельным двором и бассейном: 6 уютных комнат-«гнёзд» для 20 гостей, караоке, маджонг, барбекю и море в 5 минутах пешком.</div>
+    </div>
+  </div>
+
+  <div class="region">
+    <div class="star">✦</div>
+    <p><b>Бэйдайхэ — один из самых красивых и престижных курортов Китая.</b> Песчаные пляжи, морская канатная дорога, живописная прибрежная дорога для фотографий. Здесь любят отдыхать многие знаменитости: актёры, музыканты и деятели культуры.</p>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><div class="v">2023</div><div class="l">год<br>постройки</div></div>
+    <div class="fact"><div class="v">2</div><div class="l">этажа</div></div>
+    <div class="fact"><div class="v">6</div><div class="l">комнат<br>с санузлами</div></div>
+    <div class="fact"><div class="v">до 20</div><div class="l">гостей</div></div>
+    <div class="fact"><div class="v">5 мин</div><div class="l">до моря<br>пешком</div></div>
+    <div class="fact"><div class="v">500 м</div><div class="l">до канатной<br>дороги</div></div>
+  </div>
+
+  <div class="body">
+    <div>
+      <div class="block">
+        <h2><small>О доме</small>Весь дом и двор только для вас</h2>
+        <p class="lead">Дом сдаётся целиком. Во дворе бассейн, зона барбекю и детские развлечения, внутри караоке, маджонг и полностью оборудованная кухня с приправами.</p>
+        <p>Вечером с друзьями можно любоваться морем, дышать морским бризом, жарить мясо на улице и пить пиво. А утром отправиться за морепродуктами и вместе приготовить из улова сытный ужин.</p>
+        <p>Идеально для семейных праздников, поездок с друзьями и корпоративного тимбилдинга.</p>
+      </div>
+      <div class="block">
+        <h2><small>Расположение</small>Море в 5–8 минутах пешком</h2>
+        <ul>
+          <li><b>500 м</b> до канатной дороги через море на остров Сяньлодао</li>
+          <li>Рядом Гэцзыво, Лаохуши и парк баров Билота</li>
+          <li>Супермаркеты и рестораны в шаговой доступности</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <div class="block rooms">
+        <h2><small>Комнаты</small>Шесть «гнёзд» на 20 гостей</h2>
+        <div class="fl">1-й этаж</div>
+        <ul>
+          <li><b>«Любовное гнездо»:</b> татами 3,2 × 2 м</li>
+          <li><b>«Возвращение в гнездо»:</b> татами 3,2 × 2 м, горка, маджонг</li>
+        </ul>
+        <div class="fl">2-й этаж</div>
+        <ul>
+          <li><b>«Гнездо влюблённых»:</b> кровать 1,8 × 2 м и двухъярусная (1 × 2 / 1,5 × 2 м) с горкой</li>
+          <li><b>«Личное гнездо»:</b> кровать 1,8 × 2 м и верхняя кровать 2,8 × 2 м</li>
+          <li><b>«Гнездо встреч»:</b> две кровати 1,8 × 2 м</li>
+          <li><b>«Гнездо воспоминаний»:</b> кровать 1,8 × 2 м</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h2><small>Удобства</small>В доме есть</h2>
+        <ul>
+          <li>Отдельный санузел в каждой комнате (сухая и влажная зоны), горячая вода 24 часа</li>
+          <li>Полотенца, тапочки, средства гигиены, фен</li>
+          <li>Бассейн, караоке, маджонг, детская площадка</li>
+          <li>Кухня и всё для барбекю</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery">
+    <img class="wide" src="img/50.jpg" alt="">
+    <img src="img/43.jpg" alt="">
+    <img src="img/46.jpg" alt="">
+    <img src="img/41.jpg" alt="">
+    <img src="img/48.jpg" alt="">
+    <img src="img/49.jpg" alt="">
+    <img src="img/35.jpg" alt="">
+  </div>
+
+  <div class="foot">
+    <div class="note"><b>Почему «гнёзда»?</b> Круглые окна виллы напоминают вход в гнездо, поэтому каждая комната носит своё «гнездовое» имя.</div>
+    <div class="bottom"><span>Вилла 3 · Бэйдайхэ, остров Сяньлодао</span><span class="cta">Ждём ваших бронирований!</span></div>
+  </div>
+
+</div>
+</body>
+</html>
